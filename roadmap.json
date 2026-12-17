@@ -1,0 +1,1964 @@
+[
+ {
+  "id": "A01",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "paste TSV/CSV/Excel",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "آزموده در UI"
+ },
+ {
+  "id": "A02",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "xlsx با انتخاب شیت",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "مقایسه با pandas/openpyxl"
+ },
+ {
+  "id": "A03",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": ".xls قدیمی (BIFF8)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "۹۶۲٬۲۳۳ سلول، ۰ اختلاف"
+ },
+ {
+  "id": "A04",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "سرستون چندردیفه و ستون جداکنندهٔ خالی",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "فایل واقعی"
+ },
+ {
+  "id": "A05",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "اعداد فارسی و اعشار ٫ و ویرگول",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "A06",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "CSV: جداکنندهٔ ; | tab، نقل‌قول، رمزگذاری UTF‑8/CP1256/CP1252",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": "نمونهٔ CSV کاربر"
+ },
+ {
+  "id": "A07",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "XRD: .xrdml (PANalytical)، .xy/.dat، .raw (Bruker)",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": "نمونهٔ کاربر"
+ },
+ {
+  "id": "A08",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "XPS: خروجی Avantage (CSV/.xy)، VAMAS .vms",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": "نمونهٔ کاربر"
+ },
+ {
+  "id": "A09",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "JCAMP‑DX / .spc (طیف‌سنجی)",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": "نمونه"
+ },
+ {
+  "id": "A10",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "خروجی GC/Micro‑GC (Agilent) و MS",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": "نمونه"
+ },
+ {
+  "id": "A11",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "کشیدن‌ورهاکردن فایل و چندفایل هم‌زمان",
+  "status": 0,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "A12",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "جادوگر ورود: نوع ستون، تاریخ، واحد",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "A13",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "بازخوانی دوره‌ای از فایل",
+  "status": 0,
+  "prio": 3,
+  "effort": "M",
+  "needs": [
+   "A11"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "A14",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": ".opj/.opju (پروژهٔ Origin)",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [],
+  "validation": "فقط با نمونه‌های کاربر"
+ },
+ {
+  "id": "A15",
+  "area": "A",
+  "area_name": "ورودی داده و قالب‌ها",
+  "title": "ODS / Numbers",
+  "status": 0,
+  "prio": 3,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B01",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "خط",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B02",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "نقطه‌ای",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B03",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "خط+نماد",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B04",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "پله‌ای/آبشاری ۲بعدی",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B05",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "دو محور Y",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B06",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "محور لگاریتمی",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B07",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "نوار خطا (X و Y؛ SD/SE/CI)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "SD/SE/CI با scipy"
+ },
+ {
+  "id": "B08",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "سطح سه‌بعدی",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B09",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "پراکندگی سه‌بعدی",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B10",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "آبشاری سه‌بعدی",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B11",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "نقشهٔ حرارتی",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B12",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "ستونی/میله‌ای گروهی با خطا و نقاط تکرار",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B13",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "ستونی انباشته و درصدی",
+  "status": 0,
+  "prio": 2,
+  "effort": "S",
+  "needs": [
+   "B12"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "B14",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "هیستوگرام + چگالی/برازش نرمال و لگ‌نرمال",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B15",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "box / violin / dot‑plot",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B16",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "contour (خطوط تراز)",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B17",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "باند سایه‌دار/fill‑between",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "برای باند CI/PI برازش لازم است"
+ },
+ {
+  "id": "B18",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "قطبی/رادار",
+  "status": 0,
+  "prio": 3,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B19",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "سه‌تایی (ternary)",
+  "status": 0,
+  "prio": 3,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B20",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "حباب",
+  "status": 0,
+  "prio": 3,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B21",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "پای/دونات",
+  "status": 0,
+  "prio": 3,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B22",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "نمودارهای آماری خودکار (Q‑Q، Bland–Altman، ROC، KM، biplot، dendrogram، forest)",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "B23",
+  "area": "B",
+  "area_name": "انواع نمودار",
+  "title": "نمودار مراحل پردازش/اسلایس/انیمیشن",
+  "status": 0,
+  "prio": 3,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C01",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "عنوان/برچسب/بازهٔ محور/معکوس",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C02",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "پالت‌ها (۴)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C03",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "فونت/ضخامت/اندازه",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C04",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "راهنما پایین/راست",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C05",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "زیرتیک",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C06",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "چندپنل (a/b/c) با شبکهٔ دلخواه",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "B01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "C07",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "inset",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [
+   "C06"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "C08",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "حاشیه‌نویسی: متن، پیکان، خط، ناحیه",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "H05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "C09",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "محور شکسته",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C10",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "قالب‌های ژورنال (عرض ستون، فونت، نقطه)",
+  "status": 0,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C11",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "ذخیره/اعمال قالب نمودار",
+  "status": 1,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "G01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "C12",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "سبک هر سری: dash، نماد، پرکردن، شفافیت",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C13",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "قالب عدد ticks، علمی/مهندسی، ticks دلخواه",
+  "status": 0,
+  "prio": 2,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C14",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "رنگ‌نگاشت دلخواه و میله‌رنگ قابل‌تنظیم",
+  "status": 0.5,
+  "prio": 2,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "C15",
+  "area": "C",
+  "area_name": "شخصی‌سازی و ترکیب نمودار",
+  "title": "خروجی PDF/EPS/TIFF با dpi دلخواه",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": "SVG و PNG داریم"
+ },
+ {
+  "id": "D01",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "مدل‌های پایه (۸ مدل)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "D02",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "چندقله Gauss/Lorentz/pV",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "D03",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "برازش سراسری با پارامتر مشترک + آزمون F",
+  "status": 1,
+  "prio": 0,
+  "effort": "L",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "D04",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "SE/CI پارامتر، R²، AIC، RMSE",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "D05",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "تابع دلخواه کاربر (عبارت متنی)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "D06",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "وزن‌دهی (σ، 1/y، 1/y²، آماری)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "scipy sigma"
+ },
+ {
+  "id": "D07",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "ثابت‌کردن/قید/پیوند پارامترها",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "scipy bounds"
+ },
+ {
+  "id": "D08",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "باند اطمینان و پیش‌بینی (CI/PI)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [
+   "B17"
+  ],
+  "validation": "فرمول بسته"
+ },
+ {
+  "id": "D09",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "نمودار باقیمانده + آزمون باقیمانده (Durbin–Watson، نرمال‌بودن)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "D10",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "مقایسهٔ مدل‌ها: F، AIC/BIC، وزن Akaike",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "D11",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "جذب سطحی: Langmuir/Freundlich/Temkin/Sips/BET",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "S",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "D12",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "سینتیک: مرتبه ۰/۱/۲، pseudo‑order، Arrhenius، Eyring",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [
+   "D05"
+  ],
+  "validation": "فرمول بسته"
+ },
+ {
+  "id": "D13",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "دارویی: Emax، PK یک/دو‌بخشی",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "D14",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "رشد: logistic/Gompertz/Richards",
+  "status": 0.5,
+  "prio": 2,
+  "effort": "S",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "D15",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "برازش ODE (سینتیک چندمرحله‌ای)",
+  "status": 0,
+  "prio": 2,
+  "effort": "L",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "D16",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "برازش سطحی z=f(x,y)",
+  "status": 0,
+  "prio": 2,
+  "effort": "L",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "D17",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "بوت‌استرپ/مونت‌کارلو برای CI",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "D18",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "ذخیره/اعمال نتیجهٔ برازش روی داده‌های جدید",
+  "status": 1,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "G01",
+   "G03"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "D19",
+  "area": "D",
+  "area_name": "برازش منحنی",
+  "title": "درون‌یابی/مشتق/انتگرال/FFT/فیلتر",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": "SG و مساحت داریم"
+ },
+ {
+  "id": "E01",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "قله‌یابی/FWHM/مساحت",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "E02",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "deconvolution چندقله با SE مساحت",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "E03",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "خط پایه: خطی/modpoly/AsLS/arPLS/SNIP/لنگر",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "E04",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "Scherrer با FWHM برازش‌شده",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "E05",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "دوتایی Pd 3d (شکاف و نسبت ثابت)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "E06",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XRD: حذف Kα₂ (Rachinger)",
+  "status": 1,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "E07",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XRD: پهنای دستگاه از استاندارد (Caglioti u,v,w)",
+  "status": 1,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E08",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XRD: Williamson–Hall / Halder–Wagner / SSP",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E09",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XRD: شناسایی فاز با فهرست مرجع کاربر (d‑spacing، شاخص تطبیق)",
+  "status": 1,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "E10",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XRD: پارامتر شبکه/حجم سلول (کمترمربعات)",
+  "status": 0.5,
+  "prio": 2,
+  "effort": "M",
+  "needs": [
+   "E09"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E11",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XRD: Rietveld/Le Bail/Pawley",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [
+   "E10"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E12",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XPS: خط پایهٔ Shirley/Tougaard",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "بازپیاده‌سازی مستقل"
+ },
+ {
+  "id": "E13",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XPS: شکل‌های نامتقارن (LA، Doniach–Sunjic، GL/SGL)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E14",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XPS: قیدهای چندعنصری (شکاف، نسبت، FWHM مشترک)",
+  "status": 1,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "D07"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E15",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XPS: کمّی‌سازی RSF/ASF و نسبت اتمی",
+  "status": 1,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "E12"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E16",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XPS: depth profile / ARXPS",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "E17",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "TPD/TPR: قله، مساحت، mmol/g با کالیبراسیون دستی",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "E18",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "TPD/TPR: Redhead و Kissinger/Ozawa چند‌β برای Ea",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [
+   "D05"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E19",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "TPR: درصد کاهش و استوکیومتری H₂ (کالیبراسیون CuO)",
+  "status": 0,
+  "prio": 1,
+  "effort": "S",
+  "needs": [
+   "E17"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E20",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "طیف: Kubelka–Munk، جذب↔عبور، نرمال‌سازی، تفاضل",
+  "status": 0,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "E21",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "طیف: مشتق دوم و همواری‌سازی برای قله‌های پنهان",
+  "status": 0,
+  "prio": 1,
+  "effort": "S",
+  "needs": [
+   "D19"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E22",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "طیف‌های چندمتغیره: MCR/NMF/PCA طیفی",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "K01",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "تبدیل/گزینش‌پذیری/بیلان کربن از ppm و جریان",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "K02",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "نرخ، TOF، WHSV/GHSV",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [
+   "K01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "K03",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "Arrhenius/Eyring و Ea ± SE",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [
+   "D12"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "K04",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "تعادل ترمودینامیکی (Kp(T)، سقف تعادلی، Q/K با خوراک واقعی)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "K05",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "پایداری/غیرفعال‌شدن (TOS، ثابت واپاشی)",
+  "status": 0,
+  "prio": 1,
+  "effort": "S",
+  "needs": [
+   "D12"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "K06",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "اثر نفوذ (Weisz–Prater، Mears)",
+  "status": 0,
+  "prio": 2,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "K07",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "BET از ایزوترم N₂ (Rouquerol)، t‑plot، BJH",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "K08",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "TEM: توزیع اندازه، لگ‌نرمال، دیسپرسیون",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "B14"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "K09",
+  "area": "K",
+  "area_name": "کاتالیز و کارایی واکنش",
+  "title": "کموسورپشن (دیسپرسیون از CO pulse)",
+  "status": 0,
+  "prio": 2,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F01",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "دو گروه (t، Welch، Mann–Whitney)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "F02",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "زوجی (t، Wilcoxon)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F03",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "چندگروه (ANOVA/Welch/KW) + Tukey/GH/Dunn",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": "scipy"
+ },
+ {
+  "id": "F04",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "ANOVA دوطرفه/تکرار + Mauchly/Greenhouse–Geisser",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F05",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "ANCOVA",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F06",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "جدول توافقی (χ²، Fisher، McNemar، Cochran)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F07",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "همبستگی (Pearson/Spearman/Kendall)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F08",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "رگرسیون خطی ساده/چندگانه + تشخیص‌ها",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F09",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "لجستیک + ROC",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F10",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "پواسون",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F11",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "دوجمله‌ای منفی/ZIP/شبه‌پواسون",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F12",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "بقا: KM/log‑rank/Cox (آزمون PH کامل)",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F13",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "توافق/اعتبارسنجی روش (BA/Deming/PB/ICC/κ)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F14",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "PCA/خوشه‌بندی/آلفا",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F15",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "مدل‌های آمیخته/GEE",
+  "status": 0,
+  "prio": 1,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F16",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "GLM عمومی",
+  "status": 0,
+  "prio": 2,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F17",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "PLS/PCR/LDA",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F18",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "طبقه‌بندی ماشینی با CV (RF/SVM/kNN)",
+  "status": 0,
+  "prio": 2,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F19",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "سری زمانی (تجزیه، ARIMA، ACF)",
+  "status": 0,
+  "prio": 2,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F20",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "طراحی آزمایش: فاکتوریل، RSM، Box–Behnken",
+  "status": 0,
+  "prio": 1,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F21",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "MANOVA/تحلیل عاملی تأییدی",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F22",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "پرت: Grubbs/Dixon/Hampel",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F23",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "متاآنالیز",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F24",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "توان و حجم نمونه",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F25",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "نرمال‌بودن/GOF",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F26",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "Bootstrap/permutation",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F27",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "چندگانگی (Holm/BH)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "F28",
+  "area": "F",
+  "area_name": "آمار",
+  "title": "هم‌ارزی TOST",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "G01",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "ذخیره/بازکردن پروژه (JSON: داده+تنظیمات+نتایج)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "G02",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "undo/redo در استودیو",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "G01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "G03",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "دستورالعمل قابل‌اجرا (recipe JSON) روی دادهٔ جدید",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [
+   "G01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "G04",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "پردازش دسته‌ای چند شیت/فایل",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [
+   "G03"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "G05",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "الگوهای تحلیل ذخیره‌شده",
+  "status": 1,
+  "prio": 1,
+  "effort": "S",
+  "needs": [
+   "G01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "G06",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "اسکریپت‌نویسی (زبان محدود)",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [
+   "G03"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "G07",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "گزارش خودکار (docx/pdf) با نمودار، جدول و روش",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "G08",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "ذخیرهٔ خودکار (autosave)",
+  "status": 0,
+  "prio": 1,
+  "effort": "S",
+  "needs": [
+   "G01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "G09",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "ستون محاسباتی/فرمول (Set Column Values)",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "G10",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "ترنسپوز/ادغام/فیلتر/مرتب‌سازی/pivot",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "G11",
+  "area": "G",
+  "area_name": "خودکارسازی و پروژه",
+  "title": "واحدها و تبدیل واحد",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H01",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "پیش‌نمایش زنده",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H02",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "زوم/جابه‌جایی با ماوس",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H03",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "مکان‌نمای داده (x,y با snap)",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [
+   "H02"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "H04",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "انتخاب ناحیه (gadget): انتگرال/برازش/آمار ناحیه",
+  "status": 1,
+  "prio": 0,
+  "effort": "M",
+  "needs": [
+   "H02"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "H05",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "جابه‌جایی برچسب/عنوان با کشیدن",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H06",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "چرخش زندهٔ ۳D با ماوس",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H07",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "ویرایش مستقیم سلول جدول",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H08",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "انتخاب رنگ برای هر سری",
+  "status": 1,
+  "prio": 2,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H09",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "میان‌بر صفحه‌کلید",
+  "status": 0,
+  "prio": 3,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "H10",
+  "area": "H",
+  "area_name": "تعامل",
+  "title": "کلیک روی قله برای افزودن/حذف قلهٔ برازش",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "H02",
+   "E02"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "I01",
+  "area": "I",
+  "area_name": "مقیاس و عملکرد",
+  "title": "۱۰⁴ ردیف روان",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "I02",
+  "area": "I",
+  "area_name": "مقیاس و عملکرد",
+  "title": "۱۰⁵–۱۰⁶ ردیف (typed arrays)",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "I03",
+  "area": "I",
+  "area_name": "مقیاس و عملکرد",
+  "title": "Web Worker برای محاسبات سنگین",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "I04",
+  "area": "I",
+  "area_name": "مقیاس و عملکرد",
+  "title": "downsampling هوشمند",
+  "status": 0.5,
+  "prio": 2,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "I05",
+  "area": "I",
+  "area_name": "مقیاس و عملکرد",
+  "title": "خوشه‌بندی >۱۲۰۰ ردیف (mini‑batch)",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [
+   "I03"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "I06",
+  "area": "I",
+  "area_name": "مقیاس و عملکرد",
+  "title": "ذخیرهٔ حجم زیاد (IndexedDB)",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [
+   "G01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "I07",
+  "area": "I",
+  "area_name": "مقیاس و عملکرد",
+  "title": "parse استریمی xlsx بزرگ (>۲۰MB)",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "I03"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "J01",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "خودآزمون عددی درون‌برنامه‌ای",
+  "status": 1,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "۶۳ مقدار"
+ },
+ {
+  "id": "J02",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "اعتبارسنجی با مرجع مستقل در همهٔ روش‌ها",
+  "status": 0.5,
+  "prio": 0,
+  "effort": "L",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "J03",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "مجموعه‌های مرجع عمومی (NIST StRD و مشابه)",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": "نیازمند داده‌های مرجع"
+ },
+ {
+  "id": "J04",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "ردپای ممیزی: مراحل، نسخه، هش داده",
+  "status": 0,
+  "prio": 1,
+  "effort": "M",
+  "needs": [
+   "G01"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "J05",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "تکرارپذیری: seed و نسخه در گزارش",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "S",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "J06",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "مستند IQ/OQ/PQ قابل‌چاپ",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [
+   "J04"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "J07",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "امضای الکترونیک/کنترل دسترسی (21 CFR Part 11)",
+  "status": 0,
+  "prio": 3,
+  "effort": "L",
+  "needs": [
+   "J04"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "J08",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "راهنما و آموزش درون‌برنامه",
+  "status": 0.5,
+  "prio": 1,
+  "effort": "M",
+  "needs": [],
+  "validation": ""
+ },
+ {
+  "id": "J09",
+  "area": "J",
+  "area_name": "اعتبار و انطباق",
+  "title": "آزمون رگرسیون روی نمونه‌های کاربر (corpus)",
+  "status": 0.5,
+  "prio": 0,
+  "effort": "S",
+  "needs": [],
+  "validation": "۶ فایل واقعی XRD/XRF آزموده شد؛ مجموعهٔ رگرسیون خودکار هنوز نیست"
+ },
+ {
+  "id": "E23",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XRD: Size–Strain Plot (SSP)",
+  "status": 0,
+  "prio": 2,
+  "effort": "S",
+  "needs": [
+   "E08"
+  ],
+  "validation": ""
+ },
+ {
+  "id": "E24",
+  "area": "E",
+  "area_name": "تحلیل قله و طیف (XRD/XPS/TPD/IR)",
+  "title": "XPS: شکل LA(α,β,m)",
+  "status": 0,
+  "prio": 2,
+  "effort": "M",
+  "needs": [
+   "E13"
+  ],
+  "validation": ""
+ }
+]
